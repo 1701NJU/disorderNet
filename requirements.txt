@@ -1,0 +1,17 @@
+# Install PyTorch 2.5.1 and a matching torch-scatter 2.1.2 wheel first.
+# Install the CCDC Python API 3.6.0 from the licensed CSD distribution.
+torch-geometric==2.7.0
+numpy==2.2.6
+scipy==1.13.1
+pandas==2.2.3
+pyarrow==24.0.0
+scikit-learn==1.5.2
+xgboost==2.1.4
+networkx==3.4.2
+gemmi==0.6.7
+rdkit==2025.9.1
+matplotlib==3.10.6
+pillow==10.4.0
+openpyxl==3.1.5
+python-docx==1.2.0
+lxml==6.0.2
